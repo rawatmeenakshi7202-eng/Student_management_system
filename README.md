@@ -21,37 +21,18 @@ A desktop-based Student Management System developed using **Python**, **Tkinter*
 
 ## Database
 
-Import the `student.sql` file into MySQL before running the application.
-
-## How to Run
-
-1. Clone or download this repository.
-2. Import `student.sql` into your MySQL server.
-3. Install the required package:
-
-
-pip install mysql-connector-python
-```
-
-4. Update the MySQL connection details in `stud.py` if needed.
-5. Run the application:
-
-
-python stud.py
-```
+ `student.sql`into MySQL 
 
 ## Project Structure
 
-```
 Student-Management-System/
 │── stud.py
 │── student.sql
 │── README.md
-```
 
 
 **Meenakshi Rawat**
 
----
+
 
 ⭐ If you found this project useful, consider giving it a star.# Student_management_system
